@@ -23,6 +23,21 @@ filters:
 
 # CLASSES
 
+## Class 25: Nov 16, 2026 {.smaller}
+### ANNOUNCEMENTS
+* Nov 18 (Wedenesday) 11AM-12:15PM: Optional Exam 1 Retake
+* Nov 30 (Monday): 
+  - Prep. Day
+  - HW#4 submission
+* Dec 2 (Wednesday) 11AM-12:15PM: Exam 2/Final
+* Dec 7 (Monday) 11:59PM: Final Project Submission
+
+
+### TODAY'S AGENDA
+- Signal Coordination
+- Recap
+
+
 ## Class 19: Oct 26, 2026 {.smaller}
 
 ### ANNOUNCEMENTS

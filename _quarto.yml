@@ -86,6 +86,8 @@ website:
             text: "09NOV26-Class 23: Ch. 20 Signal Timing and Design Actuated Signals"
           - href: lecture/class24_ch21_signalCoord.qmd
             text: "11NOV26-Class 24: Ch. 21 Signal Corrdination for Arterials and Networks"
+          - href: lecture/class24_ch21_signalCoord.qmd
+            text: "16NOV26-Class 25: Ch. 21 Signal Corrdination for Arterials and Networks"
 
 
 
@@ -106,19 +108,7 @@ website:
             text: Signal Timing Design Pre-timed 
           - href: lecture/notes_ch20_SignalTimeActuated.qmd
             text: Signal Timing Desig Actuated
-            
-            
-            
-      - text: "Homeworks"
-        menu: 
-          - href: https://blackboard.sc.edu/webapps/login/
-            text: "HW #1 Graded (See Blackboard)"
-          - href: https://blackboard.sc.edu/webapps/login/
-            text: "HW #2 Posted Due Oct 5 (See Blackboard)"
-          - href: https://blackboard.sc.edu/webapps/login/
-            text: "HW #3: Posted (See Blackboard)"
-          - href: https://blackboard.sc.edu/webapps/login/
-            text: "HW #4: Not Yet Posted"
+
       - text: "Project"
         menu:
           - href: project-description.qmd

@@ -100,7 +100,7 @@ where
 
 | Freeways    | Multilane Highway    |
 |:----------------|:-------------:|
-| $FFS = 75.4 - f_{LW} - f_{LC} -3.22 \times TRD^{0.84}$|$FFS = BFFS - f_{LW} - f_{LC} - f_{M} - f_{A}$|
+| $FFS = BFFS - f_{LW} - f_{LC} -3.22 \times TRD^{0.84}$|$FFS = BFFS - f_{LW} - f_{LC} - f_{M} - f_{A}$|
 
 Where
 
@@ -111,10 +111,10 @@ Where
 * $f_{M}$ = adjustment for type of median (mph) 
 * $f_{A}$ = adjustment for access points (mpg) 
 
-* For Multilane Hwy
-  - If field data not given, $BFFS = 60$ mph
-  - If speed limit is $40$ mph or $45$ mph, $BFFS = speed\ limit + 7\ mph$
-  - If speed limit is $50$ mph or $55$ mph, $BFFS = speed\ limit + 5\ mph$
+* For Freeway or Multilane Hwy
+  - If field data not given, for freeway use $BFFS = 75.4$ mph and for multilane use $BFFS = 75.4 60$ 
+  - If speed limit is given $40$ mph or $45$ mph, $BFFS = speed\ limit + 7\ mph$
+  - If speed limit is given $50$ mph or $55$ mph, $BFFS = speed\ limit + 5\ mph$
 
 
 | Factor   | Freeways Table | Multilane Hwy Table    |

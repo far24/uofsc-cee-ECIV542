@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="ECIV 542">
-<meta name="dcterms.date" content="2026-11-11">
+<meta name="dcterms.date" content="2026-11-16">
 
 <title>Analysis of LOS – ECIV542: Traffic Engineering</title>
 <style>
@@ -4089,6 +4089,10 @@ window.Quarto = {
     <a class="dropdown-item" href="../lecture/class24_ch21_signalCoord.html">
  <span class="dropdown-text">11NOV26-Class 24: Ch. 21 Signal Corrdination for Arterials and Networks</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="../lecture/class24_ch21_signalCoord.html">
+ <span class="dropdown-text">16NOV26-Class 25: Ch. 21 Signal Corrdination for Arterials and Networks</span></a>
+  </li>  
     </ul>
   </li>
   <li class="nav-item dropdown ">
@@ -4119,29 +4123,6 @@ window.Quarto = {
         <li>
     <a class="dropdown-item" href="../lecture/notes_ch20_SignalTimeActuated.html">
  <span class="dropdown-text">Signal Timing Desig Actuated</span></a>
-  </li>  
-    </ul>
-  </li>
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-homeworks" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">Homeworks</span>
-    </a>
-    <ul class="dropdown-menu" aria-labelledby="nav-menu-homeworks">    
-        <li>
-    <a class="dropdown-item" href="https://blackboard.sc.edu/webapps/login/">
- <span class="dropdown-text">HW #1 Graded (See Blackboard)</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="https://blackboard.sc.edu/webapps/login/">
- <span class="dropdown-text">HW #2 Posted Due Oct 5 (See Blackboard)</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="https://blackboard.sc.edu/webapps/login/">
- <span class="dropdown-text">HW #3: Posted (See Blackboard)</span></a>
-  </li>  
-        <li>
-    <a class="dropdown-item" href="https://blackboard.sc.edu/webapps/login/">
- <span class="dropdown-text">HW #4: Not Yet Posted</span></a>
   </li>  
     </ul>
   </li>
@@ -4290,7 +4271,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">Published</div>
     <div class="quarto-title-meta-contents">
-      <p class="date">November 11, 2026</p>
+      <p class="date">November 16, 2026</p>
     </div>
   </div>
   
@@ -4445,7 +4426,7 @@ window.Quarto = {
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;"><span class="math inline">\(FFS = 75.4 - f_{LW} - f_{LC} -3.22 \times TRD^{0.84}\)</span></td>
+<td style="text-align: left;"><span class="math inline">\(FFS = BFFS - f_{LW} - f_{LC} -3.22 \times TRD^{0.84}\)</span></td>
 <td style="text-align: center;"><span class="math inline">\(FFS = BFFS - f_{LW} - f_{LC} - f_{M} - f_{A}\)</span></td>
 </tr>
 </tbody>
@@ -4458,11 +4439,11 @@ window.Quarto = {
 <li><p><span class="math inline">\(TRD\)</span> = total ramp density (ramps / mile)</p></li>
 <li><p><span class="math inline">\(f_{M}\)</span> = adjustment for type of median (mph)</p></li>
 <li><p><span class="math inline">\(f_{A}\)</span> = adjustment for access points (mpg)</p></li>
-<li><p>For Multilane Hwy</p>
+<li><p>For Freeway or Multilane Hwy</p>
 <ul>
-<li>If field data not given, <span class="math inline">\(BFFS = 60\)</span> mph</li>
-<li>If speed limit is <span class="math inline">\(40\)</span> mph or <span class="math inline">\(45\)</span> mph, <span class="math inline">\(BFFS = speed\ limit + 7\ mph\)</span></li>
-<li>If speed limit is <span class="math inline">\(50\)</span> mph or <span class="math inline">\(55\)</span> mph, <span class="math inline">\(BFFS = speed\ limit + 5\ mph\)</span></li>
+<li>If field data not given, for freeway use <span class="math inline">\(BFFS = 75.4\)</span> mph and for multilane use <span class="math inline">\(BFFS = 75.4 60\)</span></li>
+<li>If speed limit is given <span class="math inline">\(40\)</span> mph or <span class="math inline">\(45\)</span> mph, <span class="math inline">\(BFFS = speed\ limit + 7\ mph\)</span></li>
+<li>If speed limit is given <span class="math inline">\(50\)</span> mph or <span class="math inline">\(55\)</span> mph, <span class="math inline">\(BFFS = speed\ limit + 5\ mph\)</span></li>
 </ul></li>
 </ul>
 <table class="caption-top table">
