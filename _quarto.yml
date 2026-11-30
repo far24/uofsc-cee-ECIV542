@@ -117,6 +117,8 @@ website:
         menu:
           - href: exam/exam1_desc.qmd
             text: Exam I Topics and Guidelines
+          - href: exam/exam2_desc.qmd
+            text: Exam II Topics and Format
 
 
 format:

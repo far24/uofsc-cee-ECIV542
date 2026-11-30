@@ -1,0 +1,25 @@
+---
+title: "Exam II: Topics and Formats"
+author: "ECIV 542"
+---
+
+# 1. Exam II/Final TOPICS
+Exam II/Final will cover the topics we have gone over since Exam I, specifically from Class #12 (September 30, 2026) through Class #25 (November 16, 2026). The topics that will be covered on Exam II are:
+
+
+- Ch. 15: The Hierarchy of Intersection Control (All sub-topics)
+- Ch. 18: Principals of Intersection Signalization (Only sub-topics: 18.1 and 18.2)
+- Ch. 19: Fundamentals of Signal Timing and Design: Pre-timed Signals (All sub-topics)
+- Ch. 20: Fundamentals of Signal Timing and Design: Actuated Signals (All sub-topics)
+- Ch. 21: Signal Coordination for Arterials and Networks (Only sub-topics: 21.1, 21.2, 21.3, 21.4, and 21.6)
+- Ch. 28: Capacity and LOS Analysis: Basic Freeway and Multilane Highway Segments
+- Ch. 29: Capacity and LOS Analysis: Weaving Segments on Freeways and Multilane Highways
+- Ch. 30: Capacity and LOS Analysis: Merge and Diverge Segments on Freeways and Multilane Highways
+
+# Exam Format (100 Points Total):
+
+- Conceptual Questions (20 points): 
+  - Drawings, True/False, or Fill-in-the-blank questions.
+- Numerical Problems (80 points): 
+  - Step-by-step analytical and calculation solutions. (Note: For  Signal Timing Design and Level of Service (LOS) analysis problems, you will only be asked to solve specific parts of the procedure rather than executing every single step from start to finish.)
+
