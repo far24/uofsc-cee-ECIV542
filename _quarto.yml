@@ -119,6 +119,8 @@ website:
             text: Exam I Topics and Guidelines
           - href: exam/exam2_desc.qmd
             text: Exam II Topics and Format
+          - href: exam/clock_exam2.qmd
+            text: Exam II Timer
 
 
 format:

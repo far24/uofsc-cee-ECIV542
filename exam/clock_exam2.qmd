@@ -1,0 +1,100 @@
+---
+title: "Exam 2"
+author: "ECIV 542 (Traffic Engineering), Fall 2026"
+institute: "Dept. of CE&E, Univ. of South Carolina"
+format: 
+  revealjs:
+    theme: league
+    transition: slide
+    chalkboard: true
+    slide-number: true
+    scrollable: false
+    progress: true
+    footer: "ECIV 542"
+filters:
+- diagrams
+---
+
+## 
+![](images/exam2quotes.png)
+
+##
+
+## Time Remaining
+
+```{=html}
+<div id="custom-timer" style="text-align: center; margin-top: 1.5rem;">
+  <div id="timer-display" style="font-size: 12rem; font-weight: bold; font-family: monospace; line-height: 1.1; margin-bottom: 1.5rem;">
+    60:00 mins
+  </div>
+  <button id="start-btn" style="font-size: 1.4rem; padding: 0.6rem 1.5rem; margin-right: 0.5rem; cursor: pointer; background: #2e7d32; color: white; border: none; border-radius: 8px;">
+    Start
+  </button>
+  <button id="pause-btn" style="font-size: 1.4rem; padding: 0.6rem 1.5rem; margin-right: 0.5rem; cursor: pointer; background: #ef6c00; color: white; border: none; border-radius: 8px;">
+    Pause
+  </button>
+  <button id="reset-btn" style="font-size: 1.4rem; padding: 0.6rem 1.5rem; margin-right: 0.5rem; cursor: pointer; background: #1565c0; color: white; border: none; border-radius: 8px;">
+    Reset
+  </button>
+  <button id="end-btn" style="font-size: 1.4rem; padding: 0.6rem 1.5rem; cursor: pointer; background: #c62828; color: white; border: none; border-radius: 8px;">
+    End
+  </button>
+</div>
+
+<script>
+  (function() {
+    const initialSeconds = 300; // Set duration in seconds (300 = 5 mins)
+    let remaining = initialSeconds;
+    let intervalId = null;
+
+    const display = document.getElementById('timer-display');
+    const startBtn = document.getElementById('start-btn');
+    const pauseBtn = document.getElementById('pause-btn');
+    const resetBtn = document.getElementById('reset-btn');
+    const endBtn = document.getElementById('end-btn');
+
+    function updateDisplay() {
+      const mins = String(Math.floor(remaining / 60)).padStart(2, '0');
+      const secs = String(remaining % 60).padStart(2, '0');
+      display.textContent = `${mins}:${secs}`;
+    }
+
+    startBtn.addEventListener('click', () => {
+      if (intervalId !== null) return;
+      if (remaining === 0) remaining = initialSeconds;
+      display.style.color = '';
+      intervalId = setInterval(() => {
+        if (remaining > 0) {
+          remaining--;
+          updateDisplay();
+        } else {
+          clearInterval(intervalId);
+          intervalId = null;
+          display.style.color = '#c62828';
+        }
+      }, 1000);
+    });
+
+    pauseBtn.addEventListener('click', () => {
+      clearInterval(intervalId);
+      intervalId = null;
+    });
+
+    resetBtn.addEventListener('click', () => {
+      clearInterval(intervalId);
+      intervalId = null;
+      remaining = initialSeconds;
+      display.style.color = '';
+      updateDisplay();
+    });
+
+    endBtn.addEventListener('click', () => {
+      clearInterval(intervalId);
+      intervalId = null;
+      remaining = 0;
+      display.style.color = '#c62828';
+      updateDisplay();
+    });
+  })();
+</script>
+```
