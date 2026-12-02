@@ -16,7 +16,7 @@ filters:
 ---
 
 ## 
-![](images/exam2quotes.png)
+![](exam2quotes.png)
 
 ##
 
